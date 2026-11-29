@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Alumni Day Plan</title>
+<meta property="og:title" content="Alumni Day: the plan">
+<meta property="og:description" content="Programme, prep plan, roles and logistics for 19–20 Dec">
+<link rel="icon" href="../favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #F4EFE6; --card: #FFFDF8; --ink: #1B2233; --soft: #6B6A66;
+    --accent: #C2462B; --line: #E3DACB; --tint: #F8E6DF; --warn: #9A5B00; --warn-bg: #FFF1D6;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #141A26; --card: #1C2332; --ink: #F1ECE3; --soft: #A6A39C;
+      --accent: #F07A5C; --line: #2E3647; --tint: #3A2622; --warn: #FFC66B; --warn-bg: #3A2E16;
+    }
+  }
+  :root[data-theme="dark"] {
+    --bg: #141A26; --card: #1C2332; --ink: #F1ECE3; --soft: #A6A39C;
+    --accent: #F07A5C; --line: #2E3647; --tint: #3A2622; --warn: #FFC66B; --warn-bg: #3A2E16;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--ink);
+    font: 16px/1.5 "Work Sans", system-ui, sans-serif; }
+  .wrap { max-width: 880px; margin: 0 auto; padding: 28px 16px 64px; }
+  header { margin-bottom: 20px; }
+  .kicker { color: var(--accent); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; }
+  h1 { font-family: "Yeseva One", serif; font-weight: 400; font-size: clamp(32px, 7vw, 52px); line-height: 1.05; margin: 6px 0 8px; }
+  .sub { color: var(--soft); margin: 0; }
+  nav { display: flex; flex-wrap: wrap; gap: 8px; margin: 18px 0 8px; }
+  nav a { color: var(--ink); text-decoration: none; border: 1px solid var(--line); background: var(--card);
+    padding: 6px 12px; border-radius: 999px; font-size: 14px; font-weight: 500; }
+  nav a:hover { border-color: var(--accent); }
+  .attn { background: var(--warn-bg); border-left: 4px solid var(--warn); border-radius: 10px;
+    padding: 14px 16px; margin: 18px 0 8px; }
+  .attn b { color: var(--warn); }
+  .attn ol { margin: 6px 0 0; padding-left: 20px; }
+  section { background: var(--card); border: 1px solid var(--line); border-radius: 16px;
+    padding: 22px 20px; margin-top: 22px; }
+  h2 { font-family: "Yeseva One", serif; font-weight: 400; font-size: 28px; margin: 0 0 4px; }
+  h2 .n { color: var(--accent); margin-right: 8px; }
+  h3 { font-size: 15px; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); margin: 22px 0 8px; }
+  .note { color: var(--soft); font-size: 14px; margin: 4px 0 0; }
+  .tbl { overflow-x: auto; margin-top: 8px; }
+  table { width: 100%; border-collapse: collapse; font-size: 15px; }
+  th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: .06em; color: var(--soft);
+    font-weight: 600; padding: 8px 10px; border-bottom: 2px solid var(--line); }
+  td { padding: 10px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  tr:last-child td { border-bottom: 0; }
+  td.t { white-space: nowrap; font-weight: 600; font-variant-numeric: tabular-nums; }
+  tr.key td { background: var(--tint); }
+  tr.key td:first-child { border-left: 4px solid var(--accent); }
+  .chip { display: inline-block; font-size: 12px; font-weight: 600; padding: 1px 8px; border-radius: 999px;
+    background: var(--warn-bg); color: var(--warn); white-space: nowrap; }
+  .open { color: var(--soft); font-style: italic; }
+  ul.rules { margin: 8px 0 0; padding-left: 20px; }
+  ul.rules li { margin: 3px 0; }
+  footer { color: var(--soft); font-size: 13px; margin-top: 28px; text-align: center; }
+
+  /* Image mode: ?only=<section> renders one section as a WhatsApp image */
+  body.img { font-size: 22px; }
+  body.img .wrap { max-width: 1080px; padding: 48px 44px; }
+  body.img header, body.img nav, body.img .attn, body.img footer { display: none; }
+  body.img section { display: none; margin: 0; border-radius: 20px; padding: 40px 36px; }
+  body.img section.show { display: block; }
+  body.img table { font-size: 22px; }
+  body.img th { font-size: 16px; }
+  body.img h2 { font-size: 44px; }
+  body.img h3 { font-size: 20px; }
+  body.img .note { font-size: 19px; }
+  body.img .chip { font-size: 16px; }
+  body.img .tag { display: block; }
+  .tag { display: none; color: var(--accent); font-weight: 700; letter-spacing: .08em; text-transform: uppercase; font-size: 16px; margin-bottom: 6px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">Core team · Alumni Day</div>
+    <h1>Alumni Day: the plan</h1>
+    <p class="sub">Sat 19 &amp; Sun 20 Dec 2026 <span class="chip">to confirm</span> · PM SHRI JNV Mavinakere, Hassan</p>
+    <nav>
+      <a href="#programme">1 · Programme</a>
+      <a href="#plan">2 · Prep plan</a>
+      <a href="#operations">3 · Roles</a>
+      <a href="#logistics">4 · Logistics</a>
+    </nav>
+  </header>
+
+  <div class="attn">
+    <b>Needs an answer this week</b>
+    <ol>
+      <li>Are the dates 19–20 Dec final?</li>
+      <li>Does the cultural event start at <b>6:00</b> or <b>6:30</b>?</li>
+      <li>Who is arranging the <b>mic &amp; speaker</b> for both days?</li>
+      <li>Ask Music Sir by <b>3 Dec</b> to keep Sunday's formal function short</li>
+    </ol>
+  </div>
+
+  <!-- 1 PROGRAMME -->
+  <section id="programme">
+    <div class="tag">Alumni Day · Sat 19 Dec</div>
+    <h2><span class="n">1</span>Programme</h2>
+    <p class="note">Saturday 19 Dec</p>
+
+    <h3>The day</h3>
+    <div class="tbl"><table>
+      <tr><th>Time</th><th>What</th><th>Note</th></tr>
+      <tr><td class="t">Morning</td><td class="open">Not planned yet</td><td></td></tr>
+      <tr><td class="t">1:00–2:00</td><td>Lunch</td><td></td></tr>
+      <tr><td class="t">2:00–3:00</td><td>Free hour</td><td></td></tr>
+      <tr class="key"><td class="t">3:00–5:00</td><td><b>Games</b></td><td>Traditional games + 5 fun games, prizes on the spot</td></tr>
+      <tr><td class="t">5:00–5:30</td><td>Extra play for anyone not performing</td><td><b>5:30 hard stop</b></td></tr>
+      <tr><td class="t">5:00–6:00</td><td>Freshen up / get ready</td><td>Performers</td></tr>
+      <tr class="key"><td class="t">6:00</td><td><b>Cultural event</b> <span class="chip">6:00 or 6:30?</span></td><td></td></tr>
+    </table></div>
+
+    <h3>Cultural event</h3>
+    <div class="tbl"><table>
+      <tr><th>Start</th><th>Item</th><th>Min</th></tr>
+      <tr><td class="t">6:00</td><td>Welcome</td><td>5</td></tr>
+      <tr><td class="t">6:05</td><td>15th batch performances (5 items)</td><td>~20</td></tr>
+      <tr><td class="t">6:25</td><td>Open slot: seniors &amp; other batches</td><td>~30</td></tr>
+      <tr><td class="t">6:55</td><td>Changeover, teachers seated</td><td>5</td></tr>
+      <tr class="key"><td class="t">7:00</td><td><b>Teachers' felicitation</b></td><td>~45</td></tr>
+      <tr><td class="t">7:45</td><td>Close &amp; thanks, then buffer</td><td>10</td></tr>
+    </table></div>
+    <p class="note">If the start is 6:30, performances run 6:30–7:00 and the open slot moves after the felicitation, so it ends around 8:15.</p>
+
+    <h3>15th batch items</h3>
+    <div class="tbl"><table>
+      <tr><th>#</th><th>Item</th><th>Min</th></tr>
+      <tr><td class="t">1</td><td>Group fun dance <span class="chip">confirm team</span></td><td>5</td></tr>
+      <tr><td class="t">2</td><td>Item 2 <span class="chip">confirm</span></td><td>3</td></tr>
+      <tr><td class="t">3</td><td>Monika &amp; Bhargavi's daughter</td><td>2</td></tr>
+      <tr><td class="t">4</td><td>Monika &amp; partner <span class="chip">confirm</span></td><td>3</td></tr>
+      <tr><td class="t">5</td><td>Harish solo</td><td>3</td></tr>
+      <tr><td class="t">Extra</td><td>Monika solo, only if a slot needs filling</td><td>3–5</td></tr>
+    </table></div>
+    <p class="note">11th batch is interested in a group dance and a skit, not confirmed yet.</p>
+
+    <h3>Ground rules</h3>
+    <ul class="rules">
+      <li>Plan for 1.5 h. Tell other batches the room is limited.</li>
+      <li>All buffer goes at the end, not between items.</li>
+      <li>No prize-giving in the cultural event. Game prizes are given at the games.</li>
+      <li><b>Sunday:</b> a short formal function, then time for alumni and teachers to talk. That's the goal.</li>
+    </ul>
+  </section>
+
+  <!-- 2 PLAN -->
+  <section id="plan">
+    <div class="tag">Alumni Day · prep plan</div>
+    <h2><span class="n">2</span>Prep plan</h2>
+    <p class="note">Worked back from Sat 19 Dec. No owners yet. Pick one up!</p>
+
+    <h3>This week</h3>
+    <div class="tbl"><table>
+      <tr><th>By</th><th>Task</th><th>Needs</th></tr>
+      <tr class="key"><td class="t">1 Dec</td><td>Confirm dates and cultural start time</td><td>—</td></tr>
+      <tr class="key"><td class="t">1 Dec</td><td>Find out who is arranging mic &amp; speaker</td><td>—</td></tr>
+      <tr class="key"><td class="t">3 Dec</td><td>Music Sir: keep Sunday's formal function short</td><td>Dates</td></tr>
+      <tr><td class="t">3 Dec</td><td>Mic &amp; speaker confirmed for both days</td><td>Dates</td></tr>
+      <tr><td class="t">4 Dec</td><td>Finalise the 5 fun games with Bhargavi</td><td>—</td></tr>
+    </table></div>
+
+    <h3>Next week</h3>
+    <div class="tbl"><table>
+      <tr><th>By</th><th>Task</th><th>Needs</th></tr>
+      <tr><td class="t">5 Dec</td><td>Invite other batches to the open slot. Replies by 10 Dec.</td><td>Start time</td></tr>
+      <tr><td class="t">5 Dec</td><td>11th batch: confirm dance / skit and duration</td><td>—</td></tr>
+      <tr><td class="t">7 Dec</td><td>Final shopping list</td><td>Fun games</td></tr>
+      <tr class="key"><td class="t">10 Dec</td><td>Buy prizes &amp; game kit</td><td>Shopping list</td></tr>
+      <tr class="key"><td class="t">10 Dec</td><td>Lock performances and running order</td><td>Slot replies</td></tr>
+    </table></div>
+
+    <h3>Final week</h3>
+    <div class="tbl"><table>
+      <tr><th>By</th><th>Task</th><th>Needs</th></tr>
+      <tr><td class="t">12 Dec</td><td>Collect all music tracks</td><td>Running order</td></tr>
+      <tr><td class="t">12 Dec</td><td>Write the anchor script</td><td>Running order</td></tr>
+      <tr><td class="t">12 Dec</td><td>Felicitation: re-check gifts, attendance, transport</td><td>Dates</td></tr>
+      <tr><td class="t">14 Dec</td><td>Fill every role on the day</td><td>—</td></tr>
+      <tr class="key"><td class="t">17 Dec</td><td>Share the final run-of-show</td><td>Everything</td></tr>
+      <tr><td class="t">18 Dec</td><td>Pack: prizes, game kit, gifts, music backup</td><td>—</td></tr>
+    </table></div>
+  </section>
+
+  <!-- 3 OPERATIONS -->
+  <section id="operations">
+    <div class="tag">Alumni Day · on the day</div>
+    <h2><span class="n">3</span>Roles on the day</h2>
+    <p class="note">All open. Reply with the one you'll take.</p>
+
+    <div class="tbl"><table>
+      <tr><th>Role</th><th>When</th><th>Job</th></tr>
+      <tr><td><b>Games lead</b></td><td class="t">3:00–5:30</td><td>Runs both game areas, enforces the 5:30 stop</td></tr>
+      <tr><td><b>Prize desk</b></td><td class="t">3:00–5:30</td><td>Prizes on the spot to fun-game winners</td></tr>
+      <tr><td><b>Mic &amp; speaker</b></td><td class="t">Sat + Sun</td><td>Arrange, set up, test by 5:30</td></tr>
+      <tr><td><b>Anchor</b></td><td class="t">6:00 → end</td><td>Calls each item, runs the felicitation</td></tr>
+      <tr><td><b>Music</b></td><td class="t">5:30 → end</td><td>Plays each track in order</td></tr>
+      <tr><td><b>Backstage</b></td><td class="t">6:00 → end</td><td>Has the next item ready</td></tr>
+      <tr><td><b>Timekeeper</b></td><td class="t">6:00 → end</td><td>Keeps items to time, protects 7:00</td></tr>
+      <tr><td><b>Photo / video</b></td><td class="t">All day</td><td>Social media team</td></tr>
+    </table></div>
+
+    <h3>Saturday checkpoints</h3>
+    <div class="tbl"><table>
+      <tr><th>Time</th><th>Check</th></tr>
+      <tr><td class="t">2:30</td><td>Game kit and prizes laid out</td></tr>
+      <tr><td class="t">5:00</td><td>Games end officially. Performers go to get ready.</td></tr>
+      <tr class="key"><td class="t">5:30</td><td>All games wound up. Mic tested on stage.</td></tr>
+      <tr><td class="t">5:50</td><td>First performers backstage, tracks queued</td></tr>
+      <tr><td class="t">6:55</td><td>Teachers seated, gifts ready</td></tr>
+      <tr class="key"><td class="t">7:00</td><td>Felicitation starts, on time</td></tr>
+    </table></div>
+  </section>
+
+  <!-- 4 LOGISTICS -->
+  <section id="logistics">
+    <div class="tag">Alumni Day · logistics</div>
+    <h2><span class="n">4</span>Logistics</h2>
+
+    <h3>To buy, by 10 Dec</h3>
+    <div class="tbl"><table>
+      <tr><th>Item</th><th>For</th><th>Note</th></tr>
+      <tr><td>Prizes</td><td>Fun games</td><td>About 5 games × 1–3 places</td></tr>
+      <tr><td>Spinning tops (buguri)</td><td>Traditional games</td><td>No prizes, just the experience</td></tr>
+      <tr><td>Lagori set</td><td>Traditional games</td><td></td></tr>
+      <tr><td>Marbles</td><td>Traditional games</td><td></td></tr>
+      <tr><td>Gilli-danda <span class="chip">confirm</span></td><td>Traditional games</td><td></td></tr>
+      <tr><td>Fun-game materials</td><td>Fun games</td><td>Once the 5 games are final</td></tr>
+    </table></div>
+
+    <h3>Arrange &amp; confirm</h3>
+    <div class="tbl"><table>
+      <tr><th>Item</th><th>When</th><th>Status</th></tr>
+      <tr class="key"><td><b>Mic &amp; speaker</b></td><td>Sat + Sun</td><td><span class="chip">unconfirmed</span></td></tr>
+      <tr><td>Games area, 3–5 pm</td><td>Sat</td><td><span class="chip">ask Music Sir</span></td></tr>
+      <tr><td>Stage access from 5:30</td><td>Sat</td><td><span class="chip">ask Music Sir</span></td></tr>
+      <tr><td>Laptop / phone, aux cable, extension boards</td><td>Sat</td><td>Bring</td></tr>
+      <tr><td>Pen drive with every track (backup)</td><td>Sat</td><td>Bring</td></tr>
+    </table></div>
+
+    <h3>Transport</h3>
+    <div class="tbl"><table>
+      <tr><th>What</th><th>Route</th><th>When</th></tr>
+      <tr><td>Felicitation gifts</td><td>Bangalore → school</td><td>Before the day</td></tr>
+      <tr><td>Prizes &amp; game kit</td><td>→ school</td><td>Pack 18 Dec</td></tr>
+      <tr><td>Teachers</td><td>Plan in progress</td><td></td></tr>
+    </table></div>
+  </section>
+
+  <footer>JNV Mavinakere Alumni · core team plan · snapshot 29 Nov 2026</footer>
+</div>
+<script>
+  (function () {
+    var only = new URLSearchParams(location.search).get("only");
+    if (!only) return;
+    document.body.classList.add("img");
+    document.documentElement.setAttribute("data-theme", "light");
+    var s = document.getElementById(only);
+    if (s) s.classList.add("show");
+  })();
+</script>
+</body>
+</html>
